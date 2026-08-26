@@ -14,6 +14,11 @@ favorite_tool = st.selectbox(
     ["GitHub Desktop", "コマンドライン", "両方"],
 )
 
+favorite_food = st.selectbox(
+    "好きな食べ物",
+    ["GitHub Desktop", "コマンドライン", "両方"],
+)
+
 show_tip = st.checkbox("学習のヒントを表示する")
 if show_tip:
     st.info("小さな変更ごとにコミットすると、変更履歴を確認しやすくなります。")
